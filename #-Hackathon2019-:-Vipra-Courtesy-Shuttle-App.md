@@ -108,18 +108,34 @@ We have built an uber style hailing app for the specific organization to provide
 ### Book Ride Screen:
 
 ![](https://github.com/DharaniMuli/Hack-A-Roo-2019_VipraShuttle-Mobile/blob/master/Requirements/Mobile-Screenshots/book_ride.png)
-![](https://github.com/DharaniMuli/Hack-A-Roo-2019_VipraShuttle-Mobile/blob/master/Requirements/Mobile-Screenshots/customer_bookride1.png)
-![](https://github.com/DharaniMuli/Hack-A-Roo-2019_VipraShuttle-Mobile/blob/master/Requirements/Mobile-Screenshots/customer_book_ride2.png)
 
 ### Select Source:
 
+![](https://github.com/DharaniMuli/Hack-A-Roo-2019_VipraShuttle-Mobile/blob/master/Requirements/Mobile-Screenshots/customer_bookride1.png)
+
 ### Select Destination:
+
+![](https://github.com/DharaniMuli/Hack-A-Roo-2019_VipraShuttle-Mobile/blob/master/Requirements/Mobile-Screenshots/customer_book_ride2.png)
 
 ### ETA:
 
+![](https://github.com/DharaniMuli/Hack-A-Roo-2019_VipraShuttle-Mobile/blob/master/Requirements/Mobile-Screenshots/moving_car_1.png)
+
+### Live ETA:
+
+![](https://github.com/DharaniMuli/Hack-A-Roo-2019_VipraShuttle-Mobile/blob/master/Requirements/Mobile-Screenshots/moving_car2.png)
+
+### Driver Login:
+
+![](https://github.com/DharaniMuli/Hack-A-Roo-2019_VipraShuttle-Mobile/blob/master/Requirements/Mobile-Screenshots/login_driver.png)
+
 ### Driver Booking Alert:
 
+![](https://github.com/DharaniMuli/Hack-A-Roo-2019_VipraShuttle-Mobile/blob/master/Requirements/Mobile-Screenshots/Notify_Driver.PNG)
+
 ### View Pickup Requests:
+
+![](https://github.com/DharaniMuli/Hack-A-Roo-2019_VipraShuttle-Mobile/blob/master/Requirements/Mobile-Screenshots/driver_ride.png)
 
 
 
