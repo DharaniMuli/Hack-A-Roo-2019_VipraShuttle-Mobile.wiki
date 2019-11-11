@@ -31,7 +31,7 @@ We have built an uber style hailing app for the specific organization to provide
 * Create an account for Organization Admin
 * View lists of Line Of Business and their specific admins
 
-** Manage Drivers and Shuttles**
+**Manage Drivers and Shuttles**
 * Add Drivers to their organization and assign a shuttle to them
 * Add Shuttles and their specific driver
 * View list of Drivers and Shuttles
