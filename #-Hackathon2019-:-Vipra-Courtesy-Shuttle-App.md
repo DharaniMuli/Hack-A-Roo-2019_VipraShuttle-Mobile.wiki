@@ -63,20 +63,34 @@ We have built an uber style hailing app for the specific organization to provide
 
 
 
-# Application Screenshots
+# Web Screenshots
 
 ### Login as an Application Owner
 
+![](https://github.com/DharaniMuli/Hack-A-Roo-2019_VipraShuttle-Mobile/blob/master/Requirements/WebScreenshots/loginblankpage.JPG)
+
 ### Add and View Organization Admin
+
+![](https://github.com/DharaniMuli/Hack-A-Roo-2019_VipraShuttle-Mobile/blob/master/Requirements/WebScreenshots/addorganizationadmin.JPG)
 
 ### Add and View Organization
 
+![](https://github.com/DharaniMuli/Hack-A-Roo-2019_VipraShuttle-Mobile/blob/master/Requirements/WebScreenshots/addorganization.JPG)
+
 ### Organization Admin Login
+
+![](https://github.com/DharaniMuli/Hack-A-Roo-2019_VipraShuttle-Mobile/blob/master/Requirements/WebScreenshots/orgadmin%20login.JPG)
 
 ### Add and View Driver
 
+![](https://github.com/DharaniMuli/Hack-A-Roo-2019_VipraShuttle-Mobile/blob/master/Requirements/WebScreenshots/adddriverpage.JPG)
+
 ### Add and View Shuttle
 
+![](https://github.com/DharaniMuli/Hack-A-Roo-2019_VipraShuttle-Mobile/blob/master/Requirements/WebScreenshots/addshuttle.JPG)
+
 ### Organization Admin Dashboard
+
+![](https://github.com/DharaniMuli/Hack-A-Roo-2019_VipraShuttle-Mobile/blob/master/Requirements/WebScreenshots/dashboard.JPG)
 
 
